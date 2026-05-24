@@ -1,0 +1,8 @@
+node_modules/
+.env
+
+# Per-session užívateľské dáta — nikdy do repozitára
+data/store.json
+
+# Build output
+dist/
